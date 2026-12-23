@@ -1,6 +1,6 @@
 # VisionMate
 VisionMate is a device that is intended to assist visually impaired individuals with shopping at a grocery store. The device uses a fanny pack to carry the hardware, a camera and ultrasonic sensor as inputs, and a buzzer and vibrator as outputs. \
-This project was completed with group members as a part of the FSE 100 course at ASU. \
+__This project was completed with group members as a part of the FSE 100 course at ASU.__ \
 Pictures and video can be found in the media folder. 
 
 ## Technologies
@@ -18,4 +18,9 @@ The camera is used to recognize the object while the ultrasonic sensor determine
 - Object detection is based solely on YOLO, which leads to occasional inaccurate results.
 - Ultrasonic sensor measures the distance from the nearest object, not the distance from our targeted object.
 - Cannot look for two different objects at once.
-- The object that you want to identify must be manually inputted into the code for comparison. 
+- The object that you want to identify must be manually inputted into the code for comparison.
+
+## Potential Improvements
+- Add a list of objects instead of just one, and check objects off the list on command.
+- Include more data sets for other objects.
+- Find a way to more accurately determine distance between VisionMate and object.
