@@ -1,7 +1,8 @@
 # VisionMate
 VisionMate is a device that is intended to assist visually impaired individuals with shopping at a grocery store. The device uses a fanny pack to carry the hardware, a camera and ultrasonic sensor as inputs, and a buzzer and vibrator as outputs. \
 This project was completed with group members as a part of the FSE 100 course at ASU. \
-Pictures and video can be found in the media folder. \
+Pictures and video can be found in the media folder. 
+
 ## Technologies
 - Raspberry Pi
 - Ultrasonic Sensor
@@ -11,4 +12,10 @@ Pictures and video can be found in the media folder. \
 - Ultralytics (YOLO)
 
 ## Functionality
-The camera is used to recognize the object while the ultrasonic sensor determines how far away from the object VisionMate is. If the camera recognizes the object and the ultrasonic sensor determines that 
+The camera is used to recognize the object while the ultrasonic sensor determines how far away from the object VisionMate is. If the camera recognizes the object and the ultrasonic sensor determines that the object is within a 0.25 to 3 feet, the vibrator will activate. If the object is between 0.25 and 1.5 feet and in the cameras view, the buzzer will activate as well. Otherwise, both the buzzer and vibrator remain off.
+
+## Limitations
+- Object detection is based solely on YOLO, which leads to occasional inaccurate results.
+- Ultrasonic sensor doesn't necessarily measure how far away the specific object we're targeting is.
+- Cannot look for two different objects at once.
+- The object that you want to identify must be manually inputted into the code for comparison. 
