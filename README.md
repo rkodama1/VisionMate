@@ -1,7 +1,7 @@
 # VisionMate
 VisionMate is a device that is intended to assist visually impaired individuals with shopping at a grocery store. The device uses a fanny pack to carry the hardware, a camera and ultrasonic sensor as inputs, and a buzzer and vibrator as outputs. \
 __This project was completed with group members as a part of the FSE 100 course at ASU.__ \
-Pictures and video can be found in the images folder. 
+Pictures of the product can be found in the images folder. 
 
 ## Technologies
 - Raspberry Pi
